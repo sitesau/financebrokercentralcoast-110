@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1045,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-110",
+  "project": "mortgage-broker-central-coast-myths-8ffe730ae4f705e21db8b12690a",
+  "parent_t1_ref": "financebrokercentralcoast-154",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast myths",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-central-coast-myths-8ffe730ae4f705e21db8b12690a/",
+  "tier": "T2",
+  "writeback_nonce": "4842757c44979f09",
+  "links": [
+    {
+      "target_url": "http://mortgage-broker-central-coast-glossary-5d6a913c18df77430fad5df1.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://mortgage-broker-central-coast-glossary-5d6a913c18df77430fad5df1.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
